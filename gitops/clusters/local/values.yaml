@@ -2,9 +2,9 @@
 enabled: true
 # Routing/TLS is platform-owned; this chart creates no ingress.
 portalOrigin: https://portal.perkforge.home.arpa
-# v0.7.1, verified source/version digest from the successful image publisher.
+# v0.8.0, verified source/version digest from the successful image publisher.
 image:
-  digest: sha256:1aff18f27bb6a2354661ddf89664b686796a01387658d6f0ed134114786b02a8
+  digest: sha256:2b9190d8050ed21f2047fc8e13de36809fe16f3076c56236f14447aa3edf6c4f
 identity:
   issuer: https://keycloak.perkforge.home.arpa/auth/realms/perkforge
   clientId: portal-local

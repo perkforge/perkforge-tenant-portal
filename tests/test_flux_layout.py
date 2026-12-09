@@ -74,7 +74,7 @@ class FluxLayoutTests(unittest.TestCase):
                     self.assertEqual({o['kind'] for o in rendered}, {'Deployment', 'Service', 'ConfigMap'})
                     deployment = next(o for o in rendered if o['kind'] == 'Deployment')
                     self.assertEqual(deployment['spec']['template']['spec']['containers'][0]['image'],
-                        'ghcr.io/perkforge/perkforge-portal@sha256:1aff18f27bb6a2354661ddf89664b686796a01387658d6f0ed134114786b02a8')
+                        'ghcr.io/perkforge/perkforge-portal@sha256:2b9190d8050ed21f2047fc8e13de36809fe16f3076c56236f14447aa3edf6c4f')
                 else:
                     self.assertEqual(self.render(objects), [])
 

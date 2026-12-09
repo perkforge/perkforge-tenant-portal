@@ -1,7 +1,7 @@
 # Physical restore approval gates
 
 The physical Portal is enrolled and active. This source update selects the normally
-published v0.7.1 identity-observation image while preserving the existing pinned
+published v0.8.0 offline Janus preview image while preserving the existing pinned
 inventory baseline and all runtime permissions. Publishing configuration alone does
 not update the live image; coordinate exact enrollment/platform pins and verify
 runtime acceptance. The original prerequisites below are retained as a checklist,
@@ -169,7 +169,7 @@ chart change alone.
 
 ## Published-source baseline and identity observations
 
-Local selects Portal v0.7.1 checked image `sha256:1aff18f27bb6a2354661ddf89664b686796a01387658d6f0ed134114786b02a8`
+The preceding v0.7.1 baseline selected checked image `sha256:1aff18f27bb6a2354661ddf89664b686796a01387658d6f0ed134114786b02a8`
 (source `12aee8f7deee1aed81bb40430994f5dc2bb6de78`) and generated inventory from
 enrollment v2.4.0 commit `49839241472c17e73b0562d43983d07347b26f58`.
 This is a labeled immutable **published-source baseline**, not the cluster's
@@ -183,7 +183,7 @@ wiring. Developer/default environments remain disabled. Runtime deployment
 requires coordinating enrollment/platform release pins and the reviewed exact
 image/admission contract, after the active Mattermost promotion window.
 
-The selected v0.7.1 artifact includes verified-session protection for all compiled
+The preceding v0.7.1 artifact includes verified-session protection for all compiled
 architecture assets and the reviewed current identity/logging snapshot. Public
 access remains limited to the independent sign-in bootstrap and health/auth routes.
 Actual activation and owner-browser acceptance are separate from this source pin.
@@ -197,3 +197,7 @@ permission or session-auth setting changes. Normal publisher run 43620774611
 verified checked-build, source-tag and version-tag digest agreement.
 
 The final model records Viewer-only tenant log mapping, bounded native denial proof, retained cursor migration and writer-health alert limits. Actual tenant-human login, wider lifecycle and lossless/restart guarantees remain explicitly unverified. This pin changes no identity setting, preview input or other runtime configuration.
+
+## Portal v0.8.0 source selection
+
+Local selects the published v0.8.0 Janus offline preview image `sha256:2b9190d8050ed21f2047fc8e13de36809fe16f3076c56236f14447aa3edf6c4f` (source `d537ea08261646b667e58d14204f1b88b8409bd6`). Publisher run 48200137495 verified source/version digest agreement. This is a version-selection proposal only; no runtime permissions, identity settings, inventory baseline or activation gates change. Live exposure and acceptance remain unverified.
