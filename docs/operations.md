@@ -201,3 +201,10 @@ The final model records Viewer-only tenant log mapping, bounded native denial pr
 ## Portal v0.8.0 source selection
 
 Local selects the published v0.8.0 Janus offline preview image `sha256:2b9190d8050ed21f2047fc8e13de36809fe16f3076c56236f14447aa3edf6c4f` (source `d537ea08261646b667e58d14204f1b88b8409bd6`). Publisher run 48200137495 verified source/version digest agreement. This is a version-selection proposal only; no runtime permissions, identity settings, inventory baseline or activation gates change. Live exposure and acceptance remain unverified.
+
+The image selection in #34 was merged as a `chore:` and release-please skipped
+creating a configuration release. Treat a changed runtime image digest as a
+release-worthy `fix:` or `feat:` according to its change scope. Publish the
+configuration release through the normal reviewed release PR before coordinating
+enrollment and platform version selections. Do not infer deployment from a
+successful configuration workflow alone.
