@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.3.5](https://github.com/perkforge/perkforge-tenant-portal/compare/v2.3.4...v2.3.5) (2026-12-09)
+
+
+### Bug Fixes
+
+* record Portal v0.8.0 configuration release requirement ([#35](https://github.com/perkforge/perkforge-tenant-portal/issues/35)) ([0a3217a](https://github.com/perkforge/perkforge-tenant-portal/commit/0a3217ae6a9a2ac42e0bd982b6276631c1287072))
+
 ## [2.3.4](https://github.com/perkforge/perkforge-tenant-portal/compare/v2.3.3...v2.3.4) (2026-11-14)
 
 
